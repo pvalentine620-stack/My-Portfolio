@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Personal portfolio of an aspiring web developer building modern and responsive websites with HTML, CSS, and JavaScript."
+  />
+  <title>Web Developer Portfolio</title>
+
+  <!-- Google Fonts: Inter & Space Grotesk for clean, modern typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Skip link for keyboard accessibility -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- =========================================================
+       HEADER & NAVIGATION
+       Edit your brand/logo text and navigation links here.
+       ========================================================= -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="Home">
+        <span class="brand-mark">&lt;/&gt;</span>
+        <span class="brand-name">Dev<span class="accent-text">Portfolio</span></span>
+      </a>
+
+      <!-- Mobile menu button -->
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#contact" class="nav-link nav-link--cta">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- =========================================================
+         1. HERO SECTION
+         ========================================================= -->
+    <section class="hero section" id="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <p class="eyebrow">Welcome to my portfolio</p>
+          <h1 class="hero-title">Hi, I'm a Web Developer.</h1>
+          <p class="hero-subtitle">
+            I build modern and responsive websites.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View My Projects</a>
+            <a href="#contact" class="btn btn-secondary">Contact Me</a>
+          </div>
+        </div>
+
+        <!-- Personal photo on the right side of the introduction -->
+        <div class="hero-visual reveal">
+          <div class="hero-photo-frame">
+            <img
+              src="images/profile-photo.jpg"
+              alt="Personal portrait of the web developer"
+              class="hero-photo"
+              loading="eager"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         2. ABOUT ME SECTION
+         Edit the paragraphs below to add your name and story.
+         ========================================================= -->
+    <section class="section section--alt" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-tag">About Me</p>
+          <h2 class="section-title">Learning, Building &amp; Growing</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card reveal">
+            <p class="about-lead">
+              Hello! I'm an aspiring web developer who enjoys learning technology
+              and building clean, user-friendly websites from the ground up.
+            </p>
+            <p>
+              I'm currently focused on strengthening my foundation in front-end
+              development—turning ideas into structured HTML, thoughtful CSS
+              layouts, and interactive JavaScript features. Every project I work
+              on is an opportunity to practice good design habits, write clearer
+              code, and make sure websites look great on every screen size.
+            </p>
+            <div class="about-focus">
+              <span class="about-focus-label">Current Focus</span>
+              <ul class="tag-list tag-list--compact" aria-label="Current learning focus">
+                <li>Semantic HTML</li>
+                <li>Modern CSS Layouts</li>
+                <li>JavaScript Basics</li>
+                <li>Mobile-First Design</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="about-highlights reveal">
+            <div class="highlight-item">
+              <span class="highlight-icon" aria-hidden="true">&#9889;</span>
+              <div>
+                <h3>Curious Learner</h3>
+                <p>Exploring modern web standards, accessibility, and clean code practices.</p>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-icon" aria-hidden="true">&#128241;</span>
+              <div>
+                <h3>Mobile-First Mindset</h3>
+                <p>Designing layouts that adapt smoothly across phones, tablets, and desktops.</p>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-icon" aria-hidden="true">&#128736;</span>
+              <div>
+                <h3>Hands-On Practice</h3>
+                <p>Building small, focused websites to put new concepts directly into action.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. SKILLS SECTION
+         Core foundational skills (no inflated claims).
+         ========================================================= -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-tag">Skills</p>
+          <h2 class="section-title">Core Technologies I Work With</h2>
+          <p class="section-subtitle">
+            Building a solid front-end foundation step by step.
+          </p>
+        </div>
+
+        <div class="cards-grid cards-grid--4">
+          <article class="skill-card reveal">
+            <div class="skill-badge">HTML5</div>
+            <h3>HTML</h3>
+            <p>
+              Writing clean, semantic markup with accessible structure for
+              headings, forms, and page sections.
+            </p>
+            <ul class="skill-points">
+              <li>Semantic page landmarks</li>
+              <li>Accessible forms &amp; labels</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-badge">CSS3</div>
+            <h3>CSS</h3>
+            <p>
+              Styling modern layouts with Flexbox, CSS Grid, custom variables,
+              and smooth hover transitions.
+            </p>
+            <ul class="skill-points">
+              <li>Flexbox &amp; CSS Grid</li>
+              <li>Custom properties &amp; hover states</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-badge">JS</div>
+            <h3>JavaScript</h3>
+            <p>
+              Adding interactivity such as mobile menus, form validation, and
+              dynamic content updates.
+            </p>
+            <ul class="skill-points">
+              <li>DOM manipulation &amp; events</li>
+              <li>Form validation &amp; UI toggles</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-badge">RWD</div>
+            <h3>Responsive Web Design</h3>
+            <p>
+              Using fluid grids and media queries so pages stay readable and
+              easy to use on any device.
+            </p>
+            <ul class="skill-points">
+              <li>Fluid layouts &amp; breakpoints</li>
+              <li>Mobile, tablet &amp; desktop fit</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. PROJECTS SECTION
+         Placeholder cards clearly labeled as Practice Projects.
+         Replace titles, descriptions, and links as you build more!
+         ========================================================= -->
+    <section class="section section--alt" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-tag">Projects</p>
+          <h2 class="section-title">Practice Projects</h2>
+          <p class="section-subtitle">
+            Starter placeholders ready to be replaced with your upcoming builds.
+          </p>
+        </div>
+
+        <div class="cards-grid cards-grid--3">
+          <!-- Project Card 1 -->
+          <article class="project-card reveal">
+            <div class="project-thumb project-thumb--1">
+              <span class="project-label">Practice Project</span>
+              <div class="thumb-wireframe thumb-wireframe--landing" aria-hidden="true">
+                <span class="wf-bar wf-bar--short"></span>
+                <span class="wf-bar wf-bar--wide"></span>
+                <span class="wf-btn"></span>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>Personal Landing Page</h3>
+              <p>
+                A clean single-page layout built to practice semantic HTML,
+                custom color palettes, and responsive Flexbox sections.
+              </p>
+              <ul class="tag-list" aria-label="Technologies used">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>Responsive</li>
+              </ul>
+              <div class="project-actions">
+                <button
+                  type="button"
+                  class="btn btn-small btn-outline js-project-preview"
+                  data-title="Personal Landing Page"
+                  data-status="Practice Project (Placeholder)"
+                  data-description="A starter landing page layout created to practice page structure, hero typography, and responsive spacing. Replace this card with your own live link and GitHub repository when ready."
+                  data-tech="HTML, CSS, Responsive Design"
+                >
+                  Project Details
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project Card 2 -->
+          <article class="project-card reveal">
+            <div class="project-thumb project-thumb--2">
+              <span class="project-label">Practice Project</span>
+              <div class="thumb-wireframe thumb-wireframe--todo" aria-hidden="true">
+                <span class="wf-row"><i class="wf-check"></i><i class="wf-line"></i></span>
+                <span class="wf-row"><i class="wf-check"></i><i class="wf-line wf-line--med"></i></span>
+                <span class="wf-row"><i class="wf-check"></i><i class="wf-line"></i></span>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>Interactive To-Do App</h3>
+              <p>
+                A beginner JavaScript exercise focused on DOM manipulation,
+                adding and removing items, and simple keyboard support.
+              </p>
+              <ul class="tag-list" aria-label="Technologies used">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+              </ul>
+              <div class="project-actions">
+                <button
+                  type="button"
+                  class="btn btn-small btn-outline js-project-preview"
+                  data-title="Interactive To-Do App"
+                  data-status="Practice Project (Placeholder)"
+                  data-description="A practice web app designed to explore JavaScript events, state updates, and clean form controls. Swap in your own screenshots and repository URL once built."
+                  data-tech="HTML, CSS, JavaScript"
+                >
+                  Project Details
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project Card 3 -->
+          <article class="project-card reveal">
+            <div class="project-thumb project-thumb--3">
+              <span class="project-label">Practice Project</span>
+              <div class="thumb-wireframe thumb-wireframe--grid" aria-hidden="true">
+                <span class="wf-tile"></span>
+                <span class="wf-tile"></span>
+                <span class="wf-tile"></span>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>Responsive Product Card Grid</h3>
+              <p>
+                A multi-column grid layout practicing CSS Grid breakpoints,
+                hover elevation effects, and accessible button states.
+              </p>
+              <ul class="tag-list" aria-label="Technologies used">
+                <li>HTML</li>
+                <li>CSS Grid</li>
+                <li>Responsive</li>
+              </ul>
+              <div class="project-actions">
+                <button
+                  type="button"
+                  class="btn btn-small btn-outline js-project-preview"
+                  data-title="Responsive Product Card Grid"
+                  data-status="Practice Project (Placeholder)"
+                  data-description="A responsive card gallery made to test CSS Grid auto-fit columns, image aspect ratios, and hover transitions across mobile and desktop screens."
+                  data-tech="HTML, CSS Grid, Responsive Design"
+                >
+                  Project Details
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. SERVICES SECTION
+         ========================================================= -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-tag">Services</p>
+          <h2 class="section-title">How I Can Help</h2>
+          <p class="section-subtitle">
+            Simple, focused front-end solutions built with care.
+          </p>
+        </div>
+
+        <div class="cards-grid cards-grid--3">
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">&#127912;</div>
+            <h3>Website Design</h3>
+            <p>
+              Clean, modern dark or light layouts with clear visual hierarchy,
+              readable typography, and consistent spacing.
+            </p>
+            <ul class="service-points">
+              <li>Modern color &amp; font pairing</li>
+              <li>Clean section structure</li>
+            </ul>
+            <a
+              href="#contact"
+              class="service-link js-service-select"
+              data-service="Website Design"
+            >
+              Discuss a design &rarr;
+            </a>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">&#128640;</div>
+            <h3>Landing Pages</h3>
+            <p>
+              Focused single-page websites that clearly introduce your idea,
+              product, or personal brand with working calls to action.
+            </p>
+            <ul class="service-points">
+              <li>Clear hero &amp; call-to-action</li>
+              <li>Smooth section navigation</li>
+            </ul>
+            <a
+              href="#contact"
+              class="service-link js-service-select"
+              data-service="Landing Page"
+            >
+              Start a landing page &rarr;
+            </a>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">&#128187;</div>
+            <h3>Responsive Website Development</h3>
+            <p>
+              Hand-coded HTML, CSS, and JavaScript sites built to adapt smoothly
+              across mobile phones, tablets, and desktops.
+            </p>
+            <ul class="service-points">
+              <li>Mobile-friendly navigation</li>
+              <li>Clean, editable source code</li>
+            </ul>
+            <a
+              href="#contact"
+              class="service-link js-service-select"
+              data-service="Responsive Website Development"
+            >
+              Request development &rarr;
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. CONTACT SECTION
+         Replace your.email@example.com and social URLs with yours.
+         ========================================================= -->
+    <section class="section section--alt" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-tag">Contact</p>
+          <h2 class="section-title">Get In Touch</h2>
+          <p class="section-subtitle">
+            Have a question or want to connect? Send a message below.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Info & Social Links -->
+          <div class="contact-info reveal">
+            <h3>Direct Contact</h3>
+            <p class="contact-note">
+              Feel free to reach out by email or connect on social media.
+            </p>
+
+            <div class="email-box">
+              <span class="email-label">Email</span>
+              <div class="email-row">
+                <!-- Replace with your real email address -->
+                <a href="mailto:your.email@example.com" class="email-address" id="email-text">
+                  your.email@example.com
+                </a>
+                <button
+                  type="button"
+                  class="btn btn-small btn-outline"
+                  id="copy-email-btn"
+                >
+                  Copy
+                </button>
+              </div>
+            </div>
+
+            <div class="social-block">
+              <span class="email-label">Social Links</span>
+              <div class="social-links">
+                <!-- Replace href values with your actual profile URLs -->
+                <a
+                  href="https://github.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-link"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.35 1.09 2.92.83.09-.65.35-1.09.64-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03A9.56 9.56 0 0 1 12 6.84c.85 0 1.71.11 2.51.34 1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+                  GitHub
+                </a>
+                <a
+                  href="https://www.linkedin.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-link"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.94 8.5H3.56V19.5h3.38V8.5Zm.22-3.17a1.96 1.96 0 1 0-3.92 0 1.96 1.96 0 0 0 3.92 0ZM20.44 13.02c0-3.27-1.74-4.79-4.07-4.79-1.88 0-2.72 1.03-3.19 1.76V8.5H9.8c.04.96 0 11 0 11h3.38v-6.14c0-.33.02-.66.12-.89.26-.66.86-1.34 1.86-1.34 1.31 0 1.84 1 1.84 2.47V19.5h3.44v-6.48Z"/></svg>
+                  LinkedIn
+                </a>
+                <a
+                  href="https://x.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-link"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.21-6.82-5.97 6.82H1.67l7.73-8.84L1.25 2.25h6.83l4.71 6.23 5.45-6.23Zm-1.16 17.52h1.83L7.08 4.13H5.11l11.97 15.64Z"/></svg>
+                  X / Twitter
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <form class="contact-form reveal" id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Your name"
+                autocomplete="name"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="you@example.com"
+                autocomplete="email"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                placeholder="Tell me about your website idea or question..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              Send Message
+            </button>
+
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year">2026</span> My Portfolio. Built with HTML, CSS &amp; JavaScript.</p>
+      <a href="#top" class="back-to-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       PROJECT DETAILS MODAL
+       Opens when clicking "Project Details" on any practice card.
+       ========================================================= -->
+  <div
+    class="modal-backdrop"
+    id="project-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    hidden
+  >
+    <div class="modal-card">
+      <button
+        type="button"
+        class="modal-close"
+        id="modal-close"
+        aria-label="Close project details"
+      >
+        &times;
+      </button>
+      <span class="project-label" id="modal-status">Practice Project</span>
+      <h3 class="modal-title" id="modal-title">Project Title</h3>
+      <p class="modal-description" id="modal-description"></p>
+      <p class="modal-tech">
+        <strong>Focus:</strong> <span id="modal-tech"></span>
+      </p>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-primary btn-small" id="modal-ok">
+          Got it
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
